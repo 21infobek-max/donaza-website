@@ -1,0 +1,37 @@
+{
+  "resources": [
+    {
+      "id": "deployment-guide",
+      "name": "Deployment Guide",
+      "description": "Complete guide for deploying to Netlify and Vercel",
+      "path": "../../DEPLOYMENT_GUIDE.md",
+      "type": "markdown"
+    },
+    {
+      "id": "website-index",
+      "name": "Website Entry Point",
+      "description": "Main HTML file for the website",
+      "path": "../../index.html",
+      "type": "html"
+    },
+    {
+      "id": "netlify-config",
+      "name": "Netlify Configuration",
+      "description": "Netlify deployment configuration",
+      "path": "../../.netlify.toml",
+      "type": "toml"
+    },
+    {
+      "id": "vercel-config",
+      "name": "Vercel Configuration",
+      "description": "Vercel deployment configuration",
+      "path": "../../vercel.json",
+      "type": "json"
+    }
+  ],
+  "documentation": {
+    "overview": "Donaza website with cloud deployment configuration",
+    "technologies": ["HTML5", "CSS", "JavaScript", "Netlify", "Vercel"],
+    "deployment_targets": ["Netlify", "Vercel"]
+  }
+}

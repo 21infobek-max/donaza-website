@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONAZA - Authentic Uzbek Restaurant in Dubai</title>
+    <meta name="description" content="Experience authentic Uzbek cuisine in Dubai. Traditional recipes, expert chefs, family dining. Two locations in Al Barsha and Al Nahda.">
+    <meta name="keywords" content="Uzbek restaurant Dubai, plov, lagman, authentic Central Asian cuisine">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        :root {
+            --indigo-900: #1f2a52;
+            --amber-600: #d4a574;
+            --terracotta: #b85c4f;
+            --cream: #faf5f0;
+            --emerald: #22c55e;
+            --charcoal: #2d2d2d;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--charcoal);
+            background-color: var(--cream);
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Crimson Text', Georgia, serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1f2a52 0%, #6b4423 50%, #8b3a2e 100%);
+        }
+        
+        .pattern-divider {
+            background: white;
+            padding: 2rem;
+            border-top: 4px solid var(--indigo-900);
+            border-bottom: 4px solid var(--indigo-900);
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .pattern-diamond {
+            width: 12px;
+            height: 12px;
+            transform: rotate(45deg);
+        }
+        
+        .dish-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .dish-card:hover {
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        button {
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link {
+            position: relative;
+            color: var(--charcoal);
+        }
+        
+        .nav-link:hover {
+            color: var(--amber-600);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold" style="color: var(--amber-600);">
+                DONAZA
+            </div>
+            <div class="flex gap-8 text-sm font-medium">
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#locations" class="nav-link">Locations</a>
+                <a href="#reserve" class="px-4 py-2 text-white rounded transition" style="background-color: var(--emerald);">
+                    Reserve
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO Section -->
+    <section class="hero-gradient text-white py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(212, 165, 116, 0.1) 2px, rgba(212, 165, 116, 0.1) 4px);"></div>
+        </div>
+        <div class="relative max-w-6xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-serif mb-4 leading-tight">
+                Uzbek Soul
+            </h1>
+            <p class="text-xl mb-2" style="color: #fed7aa;">
+                Dubai Home
+            </p>
+            <p class="text-lg max-w-2xl mx-auto mb-8" style="color: #fecaca;">
+                Authentic Central Asian cuisine, crafted with generations of tradition
+            </p>
+            <button class="px-8 py-3 text-white font-medium rounded transition" style="background-color: var(--emerald);">
+                ↓ Explore Menu
+            </button>
+        </div>
+    </section>
+
+    <!-- Pattern Divider -->
+    <div class="pattern-divider">
+        <div class="pattern-diamond" style="background-color: var(--indigo-900);"></div>
+        <div class="pattern-diamond" style="background-color: var(--amber-600);"></div>
+        <div class="pattern-diamond" style="background-color: #b85c4f;"></div>
+        <div class="pattern-diamond" style="background-color: var(--amber-600);"></div>
+        <div class="pattern-diamond" style="background-color: var(--indigo-900);"></div>
+    </div>
+
+    <!-- Spice Journey Section -->
+    <section id="menu" class="max-w-6xl mx-auto px-6 py-24">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-serif mb-3">
+                The Spice Journey
+            </h2>
+            <p class="text-gray-600">
+                Each dish carries the story of an Uzbek region
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Samarkand Plov -->
+            <div class="dish-card bg-white rounded-lg overflow-hidden shadow-sm" style="border-left: 4px solid var(--amber-600);">
+                <div class="p-6">
+                    <div class="mb-3 flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-serif mb-1">Samarkand Plov</h3>
+                            <p class="text-sm uppercase tracking-wide" style="color: var(--indigo-900);">Samarkand</p>
+                        </div>
+                        <p class="text-2xl font-bold" style="color: var(--amber-600);">32 AED</p>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        Fragrant rice pilaf with tender meat, carrots, and warming spices
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bukhara Lagman -->
+            <div class="dish-card bg-white rounded-lg overflow-hidden shadow-sm" style="border-left: 4px solid var(--amber-600);">
+                <div class="p-6">
+                    <div class="mb-3 flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-serif mb-1">Bukhara Lagman</h3>
+                            <p class="text-sm uppercase tracking-wide" style="color: var(--indigo-900);">Bukhara</p>
+                        </div>
+                        <p class="text-2xl font-bold" style="color: var(--amber-600);">28 AED</p>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        Hand-pulled noodles with savory meat sauce and fresh vegetables
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kazan Kebab -->
+            <div class="dish-card bg-white rounded-lg overflow-hidden shadow-sm" style="border-left: 4px solid var(--amber-600);">
+                <div class="p-6">
+                    <div class="mb-3 flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-serif mb-1">Kazan Kebab</h3>
+                            <p class="text-sm uppercase tracking-wide" style="color: var(--indigo-900);">Fergana</p>
+                        </div>
+                        <p class="text-2xl font-bold" style="color: var(--amber-600);">55 AED</p>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        Premium mixed grill platter with meat, vegetables, and warm bread
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tashkent Shorpa -->
+            <div class="dish-card bg-white rounded-lg overflow-hidden shadow-sm" style="border-left: 4px solid var(--amber-600);">
+                <div class="p-6">
+                    <div class="mb-3 flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-serif mb-1">Tashkent Shorpa</h3>
+                            <p class="text-sm uppercase tracking-wide" style="color: var(--indigo-900);">Tashkent</p>
+                        </div>
+                        <p class="text-2xl font-bold" style="color: var(--amber-600);">20 AED</p>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        Traditional broth-based soup with tender meat and spices
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pattern Divider -->
+    <div class="pattern-divider">
+        <div class="pattern-diamond" style="background-color: var(--indigo-900);"></div>
+        <div class="pattern-diamond" style="background-color: var(--amber-600);"></div>
+        <div class="pattern-diamond" style="background-color: #b85c4f;"></div>
+        <div class="pattern-diamond" style="background-color: var(--amber-600);"></div>
+        <div class="pattern-diamond" style="background-color: var(--indigo-900);"></div>
+    </div>
+
+    <!-- Why Donaza -->
+    <section class="bg-indigo-50 py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-serif mb-12 text-center">
+                Why Donaza
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-3">🎭</div>
+                    <h3 class="font-serif text-lg mb-2">Authentic Recipes</h3>
+                    <p class="text-gray-600 text-sm">
+                        Traditional Uzbek recipes passed down through families, not modern fusion
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-3">👨‍🍳</div>
+                    <h3 class="font-serif text-lg mb-2">Expert Chefs</h3>
+                    <p class="text-gray-600 text-sm">
+                        Chefs trained in Uzbekistan, bringing true Central Asian flavors
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-4xl mb-3">❤️</div>
+                    <h3 class="font-serif text-lg mb-2">Family Dining</h3>
+                    <p class="text-gray-600 text-sm">
+                        Every meal celebrates togetherness and the joy of sharing food
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section id="locations" class="max-w-6xl mx-auto px-6 py-24">
+        <h2 class="text-4xl font-serif mb-12 text-center">
+            Visit Us
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Al Barsha -->
+            <div class="bg-white p-8 rounded-lg shadow-sm" style="border-top: 4px solid var(--emerald);">
+                <h3 class="text-2xl font-serif mb-4">Al Barsha</h3>
+                <div class="space-y-3 text-gray-700">
+                    <div class="flex items-center gap-3">
+                        <span>📍</span>
+                        <span>Al Barsha, Dubai</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span>📞</span>
+                        <a href="tel:+971547260424" class="hover:text-amber-600">
+                            +971 54 726 0424
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Al Nahda -->
+            <div class="bg-white p-8 rounded-lg shadow-sm" style="border-top: 4px solid var(--emerald);">
+                <h3 class="text-2xl font-serif mb-4">Al Nahda</h3>
+                <div class="space-y-3 text-gray-700">
+                    <div class="flex items-center gap-3">
+                        <span>📍</span>
+                        <span>Al Nahda, Dubai</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span>📞</span>
+                        <a href="tel:+971508440714" class="hover:text-amber-600">
+                            +971 50 844 0714
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserve -->
+    <section id="reserve" class="bg-gradient-to-br from-emerald-50 to-teal-50 py-24">
+        <div class="max-w-2xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-serif mb-3">
+                Reserve Your Table
+            </h2>
+            <p class="text-gray-600 mb-8">
+                Experience authentic Uzbek cuisine with family and friends
+            </p>
+            <form class="bg-white p-8 rounded-lg shadow-md space-y-4">
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-amber-600"
+                />
+                <input
+                    type="email"
+                    placeholder="Email"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-amber-600"
+                />
+                <input
+                    type="tel"
+                    placeholder="Phone"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-amber-600"
+                />
+                <input
+                    type="datetime-local"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-amber-600"
+                />
+                <button
+                    type="submit"
+                    class="w-full px-6 py-3 text-white font-medium rounded transition"
+                    style="background-color: var(--emerald);"
+                >
+                    Reserve Now
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-3">DONAZA</h3>
+                    <p class="text-gray-400">Authentic Uzbek Cuisine in Dubai</p>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-3">Follow Us</h4>
+                    <div class="flex gap-4">
+                        <a href="https://instagram.com/donaza.dubai" class="hover:text-amber-600">Instagram</a>
+                        <a href="https://tiktok.com/@donaza.dubai" class="hover:text-amber-600">TikTok</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-3">Hours</h4>
+                    <p class="text-gray-400">Daily: 11 AM - 11 PM</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 Donaza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

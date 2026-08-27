@@ -1,0 +1,30 @@
+{
+  "name": "Donaza Website Setup",
+  "description": "Claude Code plugin for setting up and managing the Donaza website project with automation recommendations and development tools",
+  "version": "1.0.0",
+  "author": "Claude",
+  "keywords": ["setup", "web-development", "deployment", "automation"],
+  "permissions": ["read", "edit", "execute"],
+  "skills": [
+    {
+      "name": "claude-automation-recommender",
+      "description": "Recommends automation workflows and Claude Code setup optimizations"
+    }
+  ],
+  "hooks": [
+    {
+      "event": "session_start",
+      "script": "hooks/session-start.js"
+    }
+  ],
+  "resources": [
+    {
+      "name": "Claude Code Documentation",
+      "url": "https://code.claude.com/docs"
+    },
+    {
+      "name": "Plugin Development Guide",
+      "url": "https://code.claude.com/docs/plugins"
+    }
+  ]
+}

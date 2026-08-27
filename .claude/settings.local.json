@@ -1,0 +1,12 @@
+{
+  "description": "Local development overrides for Claude Code settings",
+  "environment": {
+    "DEBUG": "false"
+  },
+  "tools": {
+    "run": {
+      "port": 8000,
+      "host": "localhost"
+    }
+  }
+}

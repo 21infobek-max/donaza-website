@@ -1,0 +1,45 @@
+{
+  "name": "Donaza Website",
+  "description": "Website with cloud deployment configuration",
+  "plugins": [
+    ".claude-plugin"
+  ],
+  "skills": [
+    "skills/claude-automation-recommender"
+  ],
+  "hooks": {
+    "session_start": ".claude-plugin/hooks/session-start.js"
+  },
+  "permissions": {
+    "bash": {
+      "allow": [
+        "git",
+        "npm",
+        "node",
+        "cat",
+        "ls",
+        "cd"
+      ]
+    },
+    "files": {
+      "allow": [
+        "*.html",
+        "*.md",
+        "*.json",
+        "*.toml"
+      ]
+    }
+  },
+  "environment": {
+    "NODE_ENV": "development"
+  },
+  "tools": {
+    "code-review": {
+      "enabled": true,
+      "level": "medium"
+    },
+    "run": {
+      "enabled": true
+    }
+  }
+}
